@@ -1,83 +1,350 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Rang Rekha bridal mehendi artistry, designs, packages and booking requests.">
+
   <title>Rang Rekha | Bridal Mehendi Artistry</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="/css/style.css">
 </head>
+
 <body>
+
 <header class="site-header">
-  <a class="brand" href="#home"><span class="brand-mark">✦</span><span>Rang Rekha<small>BRIDAL MEHENDI ARTISTRY</small></span></a>
+  <a class="brand" href="#home">
+    <span class="brand-mark">✦</span>
+    <span>Rang Rekha<small>BRIDAL MEHENDI ARTISTRY</small></span>
+  </a>
+
   <button class="menu-toggle" aria-label="Toggle navigation" id="menuToggle">☰</button>
-  <nav id="navLinks"><a href="#home">Home</a><a href="#gallery">Gallery</a><a href="#packages">Packages</a><a href="#about">About</a><a href="#contact">Contact</a><a class="nav-book" href="#booking">Book Now</a></nav>
+
+  <nav id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#packages">Packages</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a class="nav-book" href="#booking">Book Now</a>
+  </nav>
 </header>
+
 <main>
+
+<!-- HOME SECTION -->
 <section class="hero" id="home">
-  <div class="hero-content"><p class="eyebrow">A CELEBRATION OF TRADITION & ART</p>
+
+  <div class="hero-content">
+    <p class="eyebrow">A CELEBRATION OF TRADITION & ART</p>
+
     <h1>Where tradition<br><em>meets artistry.</em></h1>
-    <p class="hero-copy">Intricate mehendi, lovingly crafted to make your most beautiful moments unforgettable.</p>
-    <div class="hero-actions"><a class="btn btn-primary" href="#booking">Book Your Mehendi <span>↗</span></a><a class="btn btn-outline" href="#gallery">Explore Designs</a></div>
-    <div class="hero-note"><span>✦</span> Handcrafted with love, made for your story</div>
+
+    <p class="hero-copy">
+      Intricate mehendi, lovingly crafted to make your most beautiful moments unforgettable.
+    </p>
+
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#booking">Book Your Mehendi <span>↗</span></a>
+      <a class="btn btn-outline" href="#gallery">Explore Designs</a>
+    </div>
+
+    <div class="hero-note">
+      <span>✦</span> Handcrafted with love, made for your story
+    </div>
+  </div>
+
   <div class="hero-image">
     <img src="/images/bridal-mehendi.jpg.jpeg" alt="Bridal mehendi design inspiration">
-</div>
+  </div>
+
 </section>
-<section class="trust-strip"><span>✦ Bridal artistry</span><span>✦ Personalized designs</span><span>✦ Natural henna</span><span>✦ Memorable celebrations</span></section>
-<section class="section" id="gallery"><div class="section-heading"><p class="eyebrow">OUR ARTISTRY</p><h2>Every pattern, <em>a story.</em></h2><p>Explore designs inspired by timeless traditions and modern elegance.</p></div>
-  <div class="filters" id="galleryFilters"><button class="filter active" data-filter="All">All Designs</button><button class="filter" data-filter="Bridal">Bridal</button><button class="filter" data-filter="Arabic">Arabic</button><button class="filter" data-filter="Traditional">Traditional</button><button class="filter" data-filter="Engagement">Engagement</button><button class="filter" data-filter="Feet">Feet</button></div>
-  <div class="gallery-grid" id="galleryGrid"><p class="loading">Loading designs…</p></div>
+
+<!-- TRUST SECTION -->
+<section class="trust-strip">
+  <span>✦ Bridal artistry</span>
+  <span>✦ Personalized designs</span>
+  <span>✦ Natural henna</span>
+  <span>✦ Memorable celebrations</span>
 </section>
-<section class="section packages-section" id="packages"><div class="section-heading"><p class="eyebrow">MADE FOR YOUR MOMENT</p><h2>Our mehendi <em>packages.</em></h2><p>Thoughtfully curated experiences. Prices are sample project rates and can be edited by the artist.</p></div><div class="package-grid" id="packageGrid"><p class="loading">Loading packages…</p></div></section>
+
+<!-- GALLERY SECTION -->
+<section class="section" id="gallery">
+
+  <div class="section-heading">
+    <p class="eyebrow">OUR ARTISTRY</p>
+    <h2>Every pattern, <em>a story.</em></h2>
+    <p>Explore designs inspired by timeless traditions and modern elegance.</p>
+  </div>
+
+  <!-- CATEGORY FILTER -->
+  <div class="filters" id="galleryFilters">
+    <button class="filter active" data-filter="All">All Designs</button>
+    <button class="filter" data-filter="Bridal">Bridal</button>
+    <button class="filter" data-filter="Arabic">Arabic</button>
+    <button class="filter" data-filter="Traditional">Traditional</button>
+    <button class="filter" data-filter="Engagement">Engagement</button>
+    <button class="filter" data-filter="Feet">Feet</button>
+  </div>
+
+  <!-- GALLERY PRICE FILTER -->
+  <div class="price-filter">
+    <label for="galleryPriceFilter">Filter designs by price:</label>
+
+    <select id="galleryPriceFilter">
+      <option value="All">All Prices</option>
+      <option value="under1000">Under ₹1,000</option>
+      <option value="1000-2500">₹1,000 – ₹2,500</option>
+      <option value="2500-5000">Above ₹2,500 – ₹5,000</option>
+      <option value="above5000">Above ₹5,000</option>
+    </select>
+  </div>
+
+  <div class="gallery-grid" id="galleryGrid">
+    <p class="loading">Loading designs…</p>
+  </div>
+
+</section>
+
+<!-- PACKAGES SECTION -->
+<section class="section packages-section" id="packages">
+
+  <div class="section-heading">
+    <p class="eyebrow">MADE FOR YOUR MOMENT</p>
+    <h2>Our mehendi <em>packages.</em></h2>
+    <p>Thoughtfully curated experiences. Choose a package that suits your celebration.</p>
+  </div>
+
+  <!-- PACKAGE PRICE FILTER -->
+  <div class="price-filter">
+    <label for="packagePriceFilter">Filter packages by price:</label>
+
+    <select id="packagePriceFilter">
+      <option value="All">All Prices</option>
+      <option value="under1000">Under ₹1,000</option>
+      <option value="1000-2500">₹1,000 – ₹2,500</option>
+      <option value="2500-5000">Above ₹2,500 – ₹5,000</option>
+      <option value="above5000">Above ₹5,000</option>
+    </select>
+  </div>
+
+  <div class="package-grid" id="packageGrid">
+    <p class="loading">Loading packages…</p>
+  </div>
+
+</section>
+
+<!-- ABOUT SECTION -->
 <section class="heart-section" id="about">
-    <div class="heart-image">
-        <img src="/images/heart-behind.png.png" alt="Heart Behind the Art">
-        <div class="image-caption">
-            <span>✦</span> ARTISTRY WITH LOVE <span>✦</span>
-        </div>
+
+  <div class="heart-image">
+    <img src="/images/heart-behind.png.png" alt="Heart Behind the Art">
+
+    <div class="image-caption">
+      <span>✦</span> ARTISTRY WITH LOVE <span>✦</span>
     </div>
+  </div>
 
-    <div class="heart-content">
-        <p class="eyebrow">THE HEART BEHIND THE ART</p>
+  <div class="heart-content">
 
-        <h2>
-            More than mehendi.<br>
-            <em>A memory in every motif.</em>
-        </h2>
+    <p class="eyebrow">THE HEART BEHIND THE ART</p>
 
-        <div class="heart-divider">✦ ───── ✦</div>
+    <h2>
+      More than mehendi.<br>
+      <em>A memory in every motif.</em>
+    </h2>
 
-        <p class="heart-description">
-            At Rang Rekha, we believe every celebration deserves art
-            that feels personal. From delicate details to rich bridal
-            patterns, each design is created with care, patience and
-            love for tradition.
-        </p>
+    <div class="heart-divider">✦ ───── ✦</div>
 
-        <p class="heart-signature">
-            With love, <span>Rang Rekha ✦</span>
-        </p>
+    <p class="heart-description">
+      At Rang Rekha, we believe every celebration deserves art
+      that feels personal. From delicate details to rich bridal
+      patterns, each design is created with care, patience and
+      love for tradition.
+    </p>
 
-        <a href="#booking" class="btn btn-primary">
-            Let's create your look ↗
-        </a>
+    <p class="heart-signature">
+      With love, <span>Rang Rekha ✦</span>
+    </p>
 
+    <a href="#booking" class="btn btn-primary">
+      Let's create your look ↗
+    </a>
 
-    </div>
+  </div>
+
 </section>
-<section class="section booking-section" id="booking"><div class="section-heading"><p class="eyebrow">BEGIN YOUR CELEBRATION</p><h2>Request a <em>booking.</em></h2><p>Share your event details. Your booking is a request until the artist confirms it.</p></div>
-<form class="booking-form" id="bookingForm">
-  <div class="form-row"><label>Full name *<input name="customer_name" required maxlength="120" placeholder="Your name"></label><label>Phone number *<input name="phone" required maxlength="20" placeholder="+91 98765 43210"></label></div>
-  <div class="form-row"><label>Email address<input type="email" name="email" placeholder="you@example.com"></label><label>Event type *<select name="event_type" required><option value="">Select event</option><option>Wedding / Bridal</option><option>Engagement</option><option>Mehendi Ceremony</option><option>Guest Mehendi</option><option>Other</option></select></label></div>
-  <div class="form-row"><label>Event date *<input type="date" name="event_date" id="eventDate" required></label><label>Preferred time<input name="event_time" placeholder="e.g. 10:00 AM"></label></div>
-  <div class="form-row"><label>Venue / City *<input name="venue" required placeholder="Event location"></label><label>Choose package<select name="package_id" id="packageSelect"><option value="">Select a package</option></select></label></div>
-  <div class="form-row"><label>Number of people<input type="number" name="guests" min="1" max="500" value="1"></label><label>Special requests<textarea name="message" rows="3" placeholder="Design preferences, timing, etc."></textarea></label></div>
-  <button class="btn btn-primary form-submit" type="submit">Send Booking Request ↗</button><p class="form-message" id="bookingMessage" role="status"></p>
-</form></section>
-<section class="contact-section" id="contact"><div><p class="eyebrow">LET'S CONNECT</p><h2>Your special day<br><em>starts here.</em></h2></div><div class="contact-details"><p>Have questions about designs or packages? Send us an enquiry.</p><p><b>Email:</b> hello@rangrekha.example</p><p><b>Phone:</b> +91 90000 00000 (sample)</p><p><b>Instagram:</b> @rangrekha.mehendi (sample)</p><a class="btn btn-outline light" href="#booking">Make an enquiry</a></div></section>
+
+<!-- BOOKING SECTION -->
+<section class="section booking-section" id="booking">
+
+  <div class="section-heading">
+    <p class="eyebrow">BEGIN YOUR CELEBRATION</p>
+    <h2>Request a <em>booking.</em></h2>
+    <p>Share your event details. Your booking is a request until the artist confirms it.</p>
+  </div>
+
+  <form class="booking-form" id="bookingForm">
+
+    <div class="form-row">
+
+      <label>
+        Full name *
+        <input name="customer_name" required maxlength="120" placeholder="Your name">
+      </label>
+
+      <label>
+        Phone number *
+        <input name="phone" required maxlength="20" placeholder="+91 98765 43210">
+      </label>
+
+    </div>
+
+    <div class="form-row">
+
+      <label>
+        Email address
+        <input type="email" name="email" placeholder="you@example.com">
+      </label>
+
+      <label>
+        Event type *
+        <select name="event_type" required>
+          <option value="">Select event</option>
+          <option>Wedding / Bridal</option>
+          <option>Engagement</option>
+          <option>Mehendi Ceremony</option>
+          <option>Guest Mehendi</option>
+          <option>Other</option>
+        </select>
+      </label>
+
+    </div>
+
+    <div class="form-row">
+
+      <label>
+        Event date *
+        <input type="date" name="event_date" id="eventDate" required>
+      </label>
+
+      <label>
+        Preferred time
+        <input name="event_time" placeholder="e.g. 10:00 AM">
+      </label>
+
+    </div>
+
+    <!-- KARNATAKA DISTRICT DROPDOWN -->
+    <div class="form-row">
+
+      <label for="venue">
+        Select District *
+        <select id="venue" name="venue" required>
+          <option value="">Choose your district</option>
+          <option value="Bagalkot">Bagalkot</option>
+          <option value="Ballari">Ballari</option>
+          <option value="Belagavi">Belagavi</option>
+          <option value="Bengaluru Rural">Bengaluru Rural</option>
+          <option value="Bengaluru Urban">Bengaluru Urban</option>
+          <option value="Bidar">Bidar</option>
+          <option value="Chamarajanagar">Chamarajanagar</option>
+          <option value="Chikkaballapur">Chikkaballapur</option>
+          <option value="Chikkamagaluru">Chikkamagaluru</option>
+          <option value="Chitradurga">Chitradurga</option>
+          <option value="Dakshina Kannada">Dakshina Kannada</option>
+          <option value="Davanagere">Davanagere</option>
+          <option value="Dharwad">Dharwad</option>
+          <option value="Gadag">Gadag</option>
+          <option value="Hassan">Hassan</option>
+          <option value="Haveri">Haveri</option>
+          <option value="Kalaburagi">Kalaburagi</option>
+          <option value="Kodagu">Kodagu</option>
+          <option value="Kolar">Kolar</option>
+          <option value="Koppal">Koppal</option>
+          <option value="Mandya">Mandya</option>
+          <option value="Mysuru">Mysuru</option>
+          <option value="Raichur">Raichur</option>
+          <option value="Ramanagara">Ramanagara</option>
+          <option value="Shivamogga">Shivamogga</option>
+          <option value="Tumakuru">Tumakuru</option>
+          <option value="Udupi">Udupi</option>
+          <option value="Uttara Kannada">Uttara Kannada</option>
+          <option value="Vijayapura">Vijayapura</option>
+          <option value="Vijayanagara">Vijayanagara</option>
+          <option value="Yadgir">Yadgir</option>
+        </select>
+      </label>
+
+      <label>
+        Number of people
+        <input type="number" name="guests" min="1" max="500" value="1">
+      </label>
+
+    </div>
+
+    <label>
+      Special requests
+      <textarea name="message" rows="3" placeholder="Design preferences, timing, etc."></textarea>
+    </label>
+
+    <button class="btn btn-primary form-submit" type="submit">
+      Send Booking Request ↗
+    </button>
+
+    <p class="form-message" id="bookingMessage" role="status"></p>
+
+  </form>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section" id="contact">
+
+  <div>
+    <p class="eyebrow">LET'S CONNECT</p>
+    <h2>Your special day<br><em>starts here.</em></h2>
+  </div>
+
+  <div class="contact-details">
+
+    <p>Have questions about designs or packages? Send us an enquiry.</p>
+
+    <p><b>Email:</b> hello@rangrekha.example</p>
+    <p><b>Phone:</b> +91 90000 00000 (sample)</p>
+    <p><b>Instagram:</b> @rangrekha.mehendi (sample)</p>
+
+    <a class="btn btn-outline light" href="#booking">Make an enquiry</a>
+
+  </div>
+
+</section>
+
 </main>
-<footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">✦</span><span>Rang Rekha<small>BRIDAL MEHENDI ARTISTRY</small></span></a><p>Celebrate every occasion with beautiful, memorable mehendi.</p><span>© <span id="year"></span> Rang Rekha. Crafted with love.</span><a href="/admin">Artist Admin ↗</a></footer>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+  <a class="brand footer-brand" href="#home">
+    <span class="brand-mark">✦</span>
+    <span>Rang Rekha<small>BRIDAL MEHENDI ARTISTRY</small></span>
+  </a>
+
+  <p>Celebrate every occasion with beautiful, memorable mehendi.</p>
+
+  <span>© <span id="year"></span> Rang Rekha. Crafted with love.</span>
+
+  <a href="/admin">Artist Admin ↗</a>
+
+</footer>
+
 <script src="/js/app.js"></script>
-</body></html>
+
+</body>
+</html>
